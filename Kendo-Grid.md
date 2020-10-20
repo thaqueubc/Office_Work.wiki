@@ -5,4 +5,9 @@
          ![grid](https://github.com/thaqueubc/Office_Work/blob/main/images/2.jpg)
    - Add the options to display in the Grid as JSON key-value format.
          ![grid](https://github.com/thaqueubc/Office_Work/blob/main/images/3.jpg)
+   - If we need to add custom design to the a specific column, then we can add template. The value of template can be assigned inline, or it can call a method to get custom html element for that column. For example,
+       ![template](https://github.com/thaqueubc/Office_Work/blob/main/images/4.jpg) </br>
+        ![template](https://github.com/thaqueubc/Office_Work/blob/main/images/5.jpg) </br>
+
+ 
 
