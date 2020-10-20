@@ -10,5 +10,6 @@
         ![template](https://github.com/thaqueubc/Office_Work/blob/main/images/5.jpg) </br>
    - Add Sorting: **sortable: true**
    - Add Pagination: **pageable: true** and then in **data source** add **pageSize**
+       ![pagination](https://github.com/thaqueubc/Office_Work/blob/main/images/6.jpg) </br>
  
 
