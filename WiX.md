@@ -8,3 +8,5 @@
    - Installer file : filename with **.wxs** extension
    - Include file : filename with **.wxi** extension
    - Localization file: filename with **.wxl** extension
+## Add Global variables and Include files:
+   
