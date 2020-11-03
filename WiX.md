@@ -9,4 +9,5 @@
    - Include file : filename with **.wxi** extension
    - Localization file: filename with **.wxl** extension
 ## Add Global variables and Include files:
-   
+    -  Add an Include file(.wxi)
+       ![global file](https://github.com/thaqueubc/Office_Work/blob/main/images/wix1.jpg)
