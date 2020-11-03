@@ -1,2 +1,10 @@
 ## Create a Simple WiX installer:
    - Resource : https://wixtoolset.org/documentation/manual/v3/votive/authoring_first_votive_project.html
+
+## Add installation UI/Screen:
+   - Resource: https://wixtoolset.org//documentation/manual/v3/wixui/dialog_reference/wixui_featuretree.html
+
+## File Type:
+   - Installer file : filename with **.wxs** extension
+   - Include file : filename with **.wxi** extension
+   - Localization file: filename with **.wxl** extension
