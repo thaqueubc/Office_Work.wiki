@@ -17,3 +17,8 @@
    - Reference that file using <UIRef />
 
      ![wxs file](https://github.com/thaqueubc/Office_Work/blob/main/images/wix2.jpg) 
+   - Need to add a reference of **WixUIExtension**.
+     - To add a reference, Right-click on Reference and select "add reference"
+     - Browse the directory : C:\Program Files (x86)\WiX Toolset v3.11\bin. All of the dll's are stored on Bin folder.
+     - Add the Reference of WixUIExtension
+    
