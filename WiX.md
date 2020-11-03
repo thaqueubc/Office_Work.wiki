@@ -13,7 +13,7 @@
 ## Add installation UI/Screen:
    - Resource: https://wixtoolset.org//documentation/manual/v3/wixui/dialog_reference/wixui_featuretree.html
    - Inside of the project directory, add a folder called **UI** to contain all of the screens.
-   - Include a Installer file(.wxs)
+   - Include a Installer file(e.g. MainSetup.wxs)
    - Reference that file using <UIRef />
 
      ![wxs file](https://github.com/thaqueubc/Office_Work/blob/main/images/wix2.jpg) 
