@@ -1,5 +1,6 @@
 ## Create a Simple WiX installer:
-   - Resource : https://wixtoolset.org/documentation/manual/v3/votive/authoring_first_votive_project.html
+   - Resource: https://wixtoolset.org/documentation/manual/v3/votive/authoring_first_votive_project.html
+   - Tutorial with good Explanation: https://www.youtube.com/watch?v=XfwlWUJPmYU&ab_channel=svnug
 
 ## Build a WiX installer:
    - Right-click on project, then "build solution"
