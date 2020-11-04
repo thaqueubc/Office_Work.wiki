@@ -1,6 +1,10 @@
 ## Create a Simple WiX installer:
    - Resource : https://wixtoolset.org/documentation/manual/v3/votive/authoring_first_votive_project.html
 
+## Build a WiX installer:
+   - Right-click on project, then "build solution"
+   - If the build is successful, the go to bin->debug. VS will create a .msi file to install the project.
+
 ## File Type:
    - Installer file : filename with **.wxs** extension
    - Include file : filename with **.wxi** extension
