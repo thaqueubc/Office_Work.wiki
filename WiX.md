@@ -24,4 +24,5 @@
      - Reference: https://wixtoolset.org/documentation/manual/v3/howtos/general/extension_usage_introduction.html#:~:text=Right%2Dclick%20on%20the%20WiX,to%20the%20chosen%20extension%20DLL.
    - At this point, the installer will show all default installation Screen.
    - To add a Custom Screen,
+      ![custom dialog screen](https://github.com/thaqueubc/Office_Work/blob/main/images/wix3.jpg)
  
