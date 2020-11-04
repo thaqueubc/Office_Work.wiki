@@ -17,8 +17,11 @@
    - Reference that file using <UIRef />
 
      ![wxs file](https://github.com/thaqueubc/Office_Work/blob/main/images/wix2.jpg) 
-   - Need to add a reference of **WixUIExtension**.
+   - Need to add a reference of **WixUIExtension**. (**important**, otherwise it will show an **unsolved reference** error)
      - To add a reference, Right-click on Reference and select "add reference"
      - Browse the directory : C:\Program Files (x86)\WiX Toolset v3.11\bin. All of the dll's are stored on Bin folder.
-     - Add the Reference of WixUIExtension
-    
+     - Add the Reference of WixUIExtension (or any other extension)
+     - Reference: https://wixtoolset.org/documentation/manual/v3/howtos/general/extension_usage_introduction.html#:~:text=Right%2Dclick%20on%20the%20WiX,to%20the%20chosen%20extension%20DLL.
+   - At this point, the installer will show all default installation Screen.
+   - To add a Custom Screen,
+ 
