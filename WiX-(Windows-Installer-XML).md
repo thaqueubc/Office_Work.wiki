@@ -37,3 +37,7 @@
 ## To install a feature in a specific folder:
    - Install a feature inside of a folder.
      ![install a feature](https://github.com/thaqueubc/Office_Work/blob/main/images/wix6.jpg)
+
+## To add a textbox on UI:
+   - Add a control with **Type="Edit"**
+     ![install a feature](https://github.com/thaqueubc/Office_Work/blob/main/images/wix7.jpg)
