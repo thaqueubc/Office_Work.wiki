@@ -21,7 +21,7 @@
    - Source Code for Dialog Screen: https://github.com/wixtoolset/wix3/tree/develop/src/ext/UIExtension/wixlib
    - Inside of the project directory, add a folder called **UI** to contain all of the screens.
    - Include a Installer file(e.g. MainSetupUI.wxs)
-   - Reference that file using <UIRef />
+   - Reference that file using UIRef 
 
      ![wxs file](https://github.com/thaqueubc/Office_Work/blob/main/images/wix2.jpg) 
    - Need to add a reference of **WixUIExtension**. (**important**, otherwise it will show an **unsolved reference** error)
