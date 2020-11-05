@@ -31,6 +31,7 @@
    - At this point, the installer will show all default installation Screen.
    - To add a Custom Screen,
       ![custom dialog screen](https://github.com/thaqueubc/Office_Work/blob/main/images/wix3.jpg)
+      ![custom dialog screen](https://github.com/thaqueubc/Office_Work/blob/main/images/wix4.jpg)
  
 ## To install a feature in a specific folder:
    - Install a feature inside of a folder.
