@@ -18,6 +18,7 @@
 
 ## Add installation UI/Screen:
    - Resource: https://wixtoolset.org//documentation/manual/v3/wixui/dialog_reference/wixui_featuretree.html
+   - Source Code for Dialog Screen: https://github.com/wixtoolset/wix3/tree/develop/src/ext/UIExtension/wixlib
    - Inside of the project directory, add a folder called **UI** to contain all of the screens.
    - Include a Installer file(e.g. MainSetupUI.wxs)
    - Reference that file using <UIRef />
