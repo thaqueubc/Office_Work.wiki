@@ -34,8 +34,7 @@
       ![custom dialog screen](https://github.com/thaqueubc/Office_Work/blob/main/images/wix3.jpg)
    - Buttons are really important when we add a screen. We need to carefully define the **Back** and **next** button. Otherwise, it may create a loop of screens. 
       ![custom dialog screen](https://github.com/thaqueubc/Office_Work/blob/main/images/wix4.jpg)
-    - In this case, the sequence of screens are, **1. WelcomeDlg -> 2. ePASSWelcomeDlg -> 3. LicenseAgreementDlg**
-
+    - In this case, the sequence of screens are, **1. WelcomeDlg -> 2. ePASSWelcomeDlg -> 3. LicenseAgreementDlg** 
     - Resource: http://www.peshkov.biz/2015/03/replacing-standard-welcomedlg-with.html
  
 ## To install a feature in a specific folder:
