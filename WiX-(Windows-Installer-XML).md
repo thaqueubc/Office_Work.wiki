@@ -45,3 +45,11 @@
    - Add a control with **Type="Edit"**
      ![install a feature](https://github.com/thaqueubc/Office_Work/blob/main/images/wix7.jpg)
    - In this case, the sequence of screens are, **1. WelcomeDlg -> 2. ePASSWelcomeDlg -> 3. LogfileDlg -> 4. LicenseAgreementDlg**
+
+## To add an option to Browse using Custom Action method:
+   - 1. Declare a control with an ID
+        ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix8.jpg)
+   - 2. In the product.wxs file setup the custom action component. (similar to method call)
+        ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix9.jpg)
+   - 3. In the C# Action Library, declare a method to execute the custom action
+        ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix10.jpg)
