@@ -1,3 +1,16 @@
+# Outline:
+1. [ Create a Simple WiX installer ](#1)
+2. [ Getting Started ](#2)
+3. [ Building Out Our Screens ](#3)
+4. [ Connecting to the Device Photo Library ](#4)
+5. [ Nested Navigation Controllers ](#5)
+6. [ Getting the Selected Image ](#6)
+7. [ Alamofire ](#7)
+8. [ ImmagaRouter ](#8)
+9. [ Asynchronous Programming ](#9)
+10. [ Loading Data into the UI ](#10)
+
+<a name="1"></a>
 ## Create a Simple WiX installer:
    - Resource: https://wixtoolset.org/documentation/manual/v3/votive/authoring_first_votive_project.html
    - Tutorial with good Explanation: https://www.youtube.com/watch?v=XfwlWUJPmYU&ab_channel=svnug
