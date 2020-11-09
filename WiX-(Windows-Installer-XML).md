@@ -1,14 +1,14 @@
 # Outline:
 1. [ Create a Simple WiX installer ](#1)
-2. [ Getting Started ](#2)
-3. [ Building Out Our Screens ](#3)
-4. [ Connecting to the Device Photo Library ](#4)
-5. [ Nested Navigation Controllers ](#5)
-6. [ Getting the Selected Image ](#6)
-7. [ Alamofire ](#7)
-8. [ ImmagaRouter ](#8)
-9. [ Asynchronous Programming ](#9)
-10. [ Loading Data into the UI ](#10)
+2. [ Build a WiX installer ](#2)
+3. [ File Type ](#3)
+4. [ Add Global variables and Include files ](#4)
+5. [ Add an UI/Screen ](#5)
+6. [ To install a feature in a specific folder ](#6)
+7. [ To add a textbox on UI ](#7)
+8. [ To add an option to Browse using Custom Action method ](#8)
+9. [ Add Heat engine to harvest files ](#9)
+10. [ Add a batch file ](#10)
 
 <a name="1"></a>
 ## Create a Simple WiX installer:
@@ -16,20 +16,24 @@
    - Tutorial with good Explanation: https://www.youtube.com/watch?v=XfwlWUJPmYU&ab_channel=svnug
    - Resource: https://skullbogger.wordpress.com/2015/10/12/my-first-project-in-wix/
 
+<a name="2"></a>
 ## Build a WiX installer:
    - Right-click on project, then "build solution"
    - If the build is successful, the go to bin->debug. VS will create a .msi file to install the project.
 
+<a name="3"></a>
 ## File Type:
    - Installer file : filename with **.wxs** extension
    - Include file : filename with **.wxi** extension
    - Localization file: filename with **.wxl** extension
 
+<a name="4"></a>
 ## Add Global variables and Include files:
    -  Add an Include file(.wxi)
       ![global file](https://github.com/thaqueubc/Office_Work/blob/main/images/wix1.jpg)
 
-## Add installation UI/Screen:
+<a name="5"></a>
+## Add an installation UI/Screen:
    - Resource: https://wixtoolset.org//documentation/manual/v3/wixui/dialog_reference/wixui_featuretree.html
    - Source Code for Dialog Screen: https://github.com/wixtoolset/wix3/tree/develop/src/ext/UIExtension/wixlib
    - Inside of the project directory, add a folder called **UI** to contain all of the screens.
@@ -49,16 +53,19 @@
       ![custom dialog screen](https://github.com/thaqueubc/Office_Work/blob/main/images/wix4.jpg)
     - In this case, the sequence of screens are, **1. WelcomeDlg -> 2. ePASSWelcomeDlg -> 3. LicenseAgreementDlg** 
     - Resource: http://www.peshkov.biz/2015/03/replacing-standard-welcomedlg-with.html
- 
+
+<a name="6"></a>
 ## To install a feature in a specific folder:
    - Install a feature inside of a folder.
      ![install a feature](https://github.com/thaqueubc/Office_Work/blob/main/images/wix6.jpg)
 
+<a name="7"></a>
 ## To add a textbox on UI:
    - Add a control with **Type="Edit"**
      ![install a feature](https://github.com/thaqueubc/Office_Work/blob/main/images/wix7.jpg)
    - In this case, the sequence of screens are, **1. WelcomeDlg -> 2. ePASSWelcomeDlg -> 3. LogfileDlg -> 4. LicenseAgreementDlg**
 
+<a name="8"></a>
 ## To add an option to Browse using Custom Action method:
    - 1. Declare a control with an ID
         ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix8.jpg)
@@ -66,7 +73,9 @@
         ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix9.jpg)
    - 3. In the C# Action Library, declare a method to execute the custom action
         ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix10.jpg)
-## Heat engine to harvest files:
+
+<a name="9"></a>
+## Add Heat engine to harvest files:
    - **Important:** Add a C# project which has publish option.
    - Inside of the Wix installer folder, Add a folder(any folder, in this case we have added 'Publish') to contain all the files that we want to publish.
 
