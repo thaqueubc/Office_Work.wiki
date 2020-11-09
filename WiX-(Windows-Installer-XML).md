@@ -56,6 +56,7 @@
 ## Heat engine to harvest files:
    - **Important:** Add a C# project which has publish option.
    - Inside of the Wix installer folder, Add a folder(any folder, in this case we have added 'Publish') to contain all the files that we want to publish.
+
       ![harvesting files](https://github.com/thaqueubc/Office_Work/blob/main/images/wix11.jpg)
    - Right-click on the C# project and select Publish. Then choose the folder Publish as a Target Location.
       ![harvesting files](https://github.com/thaqueubc/Office_Work/blob/main/images/wix12.jpg)
@@ -63,3 +64,6 @@
        ![harvesting files](https://github.com/thaqueubc/Office_Work/blob/main/images/wix13.jpg)
    - Reload the project and Right-click on Properties -> Build. then set the **SourceDir** to the folder that we want to publish
       ![harvesting files](https://github.com/thaqueubc/Office_Work/blob/main/images/wix14.jpg)
+   - Add the ComponentGroupRef for the "HarvestedFilesComponents" on the Product.wxs
+     ![harvesting files](https://github.com/thaqueubc/Office_Work/blob/main/images/wix15.jpg)
+   - Build the installer. This will generate a new wxs file inside of the Component Folder containing all of the harvested files from the **Publish** folder.
