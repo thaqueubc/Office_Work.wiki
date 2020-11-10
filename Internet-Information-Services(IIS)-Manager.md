@@ -1,7 +1,11 @@
+## IIS:
+   - IIS is Windows Service that allows to host and manage a website on **Windows** system (this is similar to Apache on Linux)
+   - IIS can be installed on Windows Client machine(e.g. Windows 7, 8, 9) or Windows Server Machine (e.g. Windows 2012, 2016, 2019)
+
 ## Application Pool:
-   - Application pools allow to isolate the web applications from one another, even if they are running on the same server. This way, if there is an error in one app, it won't take down other applications.
-   - Applications pools allow to separate different apps which require different levels of security.
-   - Assume scenario where swimmers swim in swimming pool in the areas reserved for them.what happens if swimmers swim other than the areas reserved for them,the whole thing would become mess.similarly iis uses application pools to seperate one process from another.
+   - Application pools allow isolating the web applications from one another, even if they are running on the same server. This way, if there is an error in one app, it won't take down other applications.
+   - Applications pools allow separating different apps that require different levels of security.
+   - Assume a scenario where swimmers swim in the swimming pool in the areas reserved for them.what happens if swimmers swim other than the areas reserved for them, the whole thing would become a mess. Similarly, IIS uses application pools to separate one process from another.
    - Resource: https://www.developer.com/net/asp/article.php/2245511/IIS-and-ASPNET-The-Application-Pool.htm
 
 ## Create an application pool:
