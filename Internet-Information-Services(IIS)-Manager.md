@@ -8,6 +8,6 @@
    - IIS Manager:
      ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix16.jpg)
    - Set the property using an *Include* file (e.g. ComponentSettings.wxi)
-     ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix19.jpg)  
-   - Create a **Source** file (e.g. IISComponents.wxs)
      ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix18.jpg)  
+   - Create a **Source** file (e.g. IISComponents.wxs)
+     ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix17.jpg)  
