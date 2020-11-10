@@ -11,3 +11,5 @@
      ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix18.jpg)  
    - Create a **Source** file (e.g. IISComponents.wxs)
      ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix17.jpg)  
+   - Add the IISComponent file in Product.wxs as a feature. (include that in the installation process)
+     ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix19.jpg)  
