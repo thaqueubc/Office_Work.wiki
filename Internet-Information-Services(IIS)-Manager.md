@@ -17,3 +17,7 @@
      ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix17.jpg)  
    - Add the IISComponent file in Product.wxs as a feature. (include that in the installation process)
      ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix19.jpg)  
+
+## Quote inside of a String:
+   - Either use **//** or use ** /*/* **
+        ![quote issue](https://github.com/thaqueubc/Office_Work/blob/main/images/9.jpg)  
