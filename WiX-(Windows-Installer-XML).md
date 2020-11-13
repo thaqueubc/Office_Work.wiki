@@ -67,14 +67,23 @@
    - In this case, the sequence of screens are, **1. WelcomeDlg -> 2. ePASSWelcomeDlg -> 3. LogfileDlg -> 4. LicenseAgreementDlg**
 
 <a name="8"></a>
-## To add an option to Browse using Custom Action method:
-   - 1. Declare a control with an ID
-        ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix8.jpg)
-   - 2. In the product.wxs file setup the custom action component. (similar to method call)
-        ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix9.jpg)
-   - 3. In the C# Action Library, declare a method to execute the custom action
-        ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix10.jpg)
-
+## Adding a Custom Action method:
+   - We can do it in two different approach.
+     ### Approach-01: Using C# Custom Action Library
+     - 1. Declare a control with an ID
+           ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix8.jpg)
+     - 2. In the Product.wxs file, declare the custom action component. (similar to method declaration)
+           ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix9.jpg)
+     - 3. In the C# Action Library, declare a method to execute the custom action
+           ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix10.jpg)
+     - 4. In the Product.wxs file, execute the custom action. **Install Execute Sequence is very important.**
+            ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix22.jpg)
+    ### Approach-02: Executing command using appcmd:
+       - 1. Instead of using an action method, we can directly execute the custom action using appcmd. This is good for execution of single command.
+       - 2. We can declare a Custom action with an ID which will hold a command
+             ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix23.jpg)
+       - 3. Using InstallExecuteSequence execute that command.
+             ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix24.jpg)
 <a name="9"></a>
 ## Add Heat engine to harvest files:
    - **Important:** Add a C# project which has publish option.
