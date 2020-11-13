@@ -6,7 +6,7 @@
 5. [ Add an UI/Screen ](#5)
 6. [ To install a feature in a specific folder ](#6)
 7. [ To add a textbox on UI ](#7)
-8. [ To add an option to Browse using Custom Action method ](#8)
+8. [ Adding a Custom Action method ](#8)
 9. [ Add Heat engine to harvest files ](#9)
 10. [ Batch command to handle Errors ](#10)
 11. [ Update an Installer ](#11)
@@ -78,11 +78,12 @@
            ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix10.jpg)
      - 4. In the Product.wxs file, execute the custom action. **Install Execute Sequence is very important.**
             ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix22.jpg)
-    ### Approach-02: Executing command using appcmd:
-       - 1. Instead of using an action method, we can directly execute the custom action using appcmd. This is good for execution of single command.
-       - 2. We can declare a Custom action with an ID which will hold a command
+
+     ### Approach-02: Executing command using appcmd:
+        - 1. Instead of using an action method, we can directly execute the custom action using appcmd. This is good for execution of single command.
+        - 2. We can declare a Custom action with an ID which will hold a command
              ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix23.jpg)
-       - 3. Using InstallExecuteSequence execute that command.
+        - 3. Using InstallExecuteSequence execute that command.
              ![browse](https://github.com/thaqueubc/Office_Work/blob/main/images/wix24.jpg)
 <a name="9"></a>
 ## Add Heat engine to harvest files:
