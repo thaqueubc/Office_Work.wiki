@@ -19,5 +19,5 @@
      ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix19.jpg)  
 
 ## Quote inside of a String:
-   - Either use **//** or use ** /*/* **
+   - To write double quote inside of a double quoted string either use // or use /*/* 
         ![quote issue](https://github.com/thaqueubc/Office_Work/blob/main/images/9.jpg)  
