@@ -8,7 +8,8 @@
 7. [ To add a textbox on UI ](#7)
 8. [ To add an option to Browse using Custom Action method ](#8)
 9. [ Add Heat engine to harvest files ](#9)
-10. [ Add a batch file ](#10)
+10. [ Batch command to handle Errors ](#10)
+11. [ Update an Installer ](#11)
 
 <a name="1"></a>
 ## Create a Simple WiX installer:
@@ -89,3 +90,8 @@
    - Add the ComponentGroupRef for the "HarvestedFilesComponents" on the Product.wxs
      ![harvesting files](https://github.com/thaqueubc/Office_Work/blob/main/images/wix15.jpg)
    - Build the installer. This will generate a new wxs file inside of the Component Folder containing all of the harvested files from the **Publish** folder.
+
+<a name="10"></a>
+## Batch command to handle Errors:
+   - Installing a product (.msi file) using batch command is helpful to add custom error message to the Log file. This customize error message will provide more insight about the internal error. Otherwise, in most of the cases, System generated error messages are not detailed and not very helpful to troubleshoot.
+       ![batch cmd](https://github.com/thaqueubc/Office_Work/blob/main/images/wix20.jpg)
