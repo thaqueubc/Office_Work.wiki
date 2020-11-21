@@ -21,3 +21,9 @@
 ## Quote inside of a String:
    - To write double quote inside of a double quoted string either use **&quote;** or use the following approach.
         ![quote issue](https://github.com/thaqueubc/Office_Work/blob/main/images/9.jpg)  
+## How IIS works:
+   - When we build/compile a .net project, it creates a **dll** in **Project root -> bin -> debug ** folder. If we want to use this project in any other project as a reference, then we need to add the dll.
+        ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/iis1.jpg) 
+        ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/iis3.jpg) 
+   - When we build a project and run it using Local IIS, it creates a virtual directory, where all files are published/installed.
+       ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/iis2.jpg) 
