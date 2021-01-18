@@ -24,3 +24,5 @@
     ![custom filter](https://github.com/thaqueubc/Office_Work/blob/main/images/f3.jpg) 
   - The custom filter of ID column looks like:
      ![custom filter](https://github.com/thaqueubc/Office_Work/blob/main/images/f4.jpg) 
+
+     Now, we have only 4 filter options which is defined on number operator.
