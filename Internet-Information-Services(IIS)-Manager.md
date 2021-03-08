@@ -28,3 +28,10 @@
         ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/iis3.jpg) 
    - When we build a project and run it using Local IIS, it creates a virtual directory, where all files are published/installed.
        ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/iis2.jpg) 
+
+## Setup and Publish an application using IIS Server Manager:
+   - Create Application folders on C Drive and Copy Paste the Published folders.
+   - On IIS Server Manager, **Add an Application Pool**.
+       ![IIS - add app pool](https://github.com/thaqueubc/Office_Work/blob/main/images/iis5.jpg) 
+   - **Add an Application** under the Site -> Default Website.
+        ![IIS - add site](https://github.com/thaqueubc/Office_Work/blob/main/images/iis4.jpg) 
