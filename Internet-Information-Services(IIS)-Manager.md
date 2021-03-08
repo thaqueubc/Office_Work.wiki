@@ -35,3 +35,7 @@
        ![IIS - add app pool](https://github.com/thaqueubc/Office_Work/blob/main/images/iis5.jpg) 
    - **Add an Application** under the Site -> Default Website.
         ![IIS - add site](https://github.com/thaqueubc/Office_Work/blob/main/images/iis4.jpg) 
+   - Open **EPASSReportsUI -> Manage Application -> Advance Settings** and check the Application Pool and the Physical Path
+       ![IIS - add site](https://github.com/thaqueubc/Office_Work/blob/main/images/iis6.jpg) 
+   - Next, Open ** Authentication -> Anonymous Authentication -> Edit **. Only  Anonymous Authentication should be enabled and all others should be disabled.
+       ![IIS - add site](https://github.com/thaqueubc/Office_Work/blob/main/images/iis7.jpg) 
