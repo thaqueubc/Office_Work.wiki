@@ -43,4 +43,4 @@
        ![IIS - add site](https://github.com/thaqueubc/Office_Work/blob/main/images/iis6.jpg) 
    - Next, Open **Authentication -> Anonymous Authentication -> Edit**. Only  Anonymous Authentication should be enabled and all others should be disabled. 
         
-    ![IIS - add site](https://github.com/thaqueubc/Office_Work/blob/main/images/iis7.jpg) 
+        ![IIS - add site](https://github.com/thaqueubc/Office_Work/blob/main/images/iis7.jpg) 
