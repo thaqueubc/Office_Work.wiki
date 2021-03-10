@@ -118,4 +118,4 @@
 ## Run an Installer:
    - Clean and Rebuild the project.
    - Go to: \bin\Debug\en-us\ folder and run the **.msi** file.
-   - Or, run the batch(.bat) file on the wix project directory , e.g. run TestWithLog-debug.bat from install-yale-report-pack\ReportPack directory. Installing using a batch file will give more info in the log file.
+   - Or, run the batch(.bat) file on the wix project directory , e.g. run TestWithLog-debug.bat from install-yale-report-pack\ReportPack directory. Install using a batch file will give more info in the log file.
