@@ -10,7 +10,7 @@
 9. [ Add Heat engine to harvest files ](#9)
 10. [ Batch command to handle Errors ](#10)
 11. [ Update an Installer ](#11)
-
+12. [Run an installer ](#12)
 <a name="1"></a>
 ## Create a Simple WiX installer:
    - Resource: https://wixtoolset.org/documentation/manual/v3/votive/authoring_first_votive_project.html
@@ -113,3 +113,9 @@
    - Change the version Number. **Never change the Upgrade Code. Upgrade code is unique for all versions.**
    - Clean and build the installer.
        ![update](https://github.com/thaqueubc/Office_Work/blob/main/images/wix21.jpg)
+
+<a name="12"></a>
+## Run an Installer:
+   - Clean and Rebuild the project.
+   - Go to: \bin\Debug\en-us\ folder and run the **.msi** file.
+   - Or, run the batch(.bat) file on the wix project directory , e.g. run TestWithLog-debug.bat from install-yale-report-pack\ReportPack directory. Installing using a batch file will give more info in the log file.
