@@ -1,0 +1,16 @@
+## Workflow
+   * Database First 
+     * We design our tables
+     * EF generates domain classes
+   * Code First
+     * We design our classes
+     * EF generates database tables
+   * Model First
+     * We create a UML diagram
+     * EF generates domain classes and tables
+
+## Middleware:
+   - In MVC application, when we send a request from browser to server, it directly goes to the controller, then all the processing happen inside the controller and we get the response back as a view on the browser. But, before hitting to the controllers, the request has to pass through some components, these components are knowns as **HTTP Pipeline**.
+    
+   ![middleware](https://github.com/thaqueubc/Office_Work/blob/main/images/middleware1.jpg)
+ 
