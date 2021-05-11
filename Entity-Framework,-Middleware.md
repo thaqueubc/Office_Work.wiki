@@ -20,4 +20,5 @@
       ![middleware](https://github.com/thaqueubc/Office_Work/blob/main/images/middleware2.png)
    - **app.Use()** : app.Use() middleware is used to add a new middleware in the request pipeline.
    - **next()**: Pass the request from a middleware to the next one.
+   - ** app.UseRouting()**: Map the Url to a particular resource.
  
