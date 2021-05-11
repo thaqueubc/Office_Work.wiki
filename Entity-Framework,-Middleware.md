@@ -17,6 +17,6 @@
    - **HTTP Pipeline**  is configured in **Configure** method of **startup.cs** file.
    - **Middleware** is a component of the **HTTP Pipeline**. In an asp.net application we use multiple middleware and these middleware has access to all request and response.
    - Basic workflow of middleware: the sequence of middleware is important.
-      ![middleware](https://github.com/thaqueubc/Office_Work/blob/main/images/middleware2.jpg)
+      ![middleware](https://github.com/thaqueubc/Office_Work/blob/main/images/middleware2.png)
      
  
