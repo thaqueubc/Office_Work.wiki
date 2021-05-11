@@ -18,5 +18,6 @@
    - **Middleware** is a component of the **HTTP Pipeline**. In an asp.net application we use multiple middleware and these middleware has access to all request and response.
    - Basic workflow of middleware: the sequence of middleware is important.
       ![middleware](https://github.com/thaqueubc/Office_Work/blob/main/images/middleware2.png)
-     
+   - **app.Use()** : app.Use() middleware is used to add a new middleware in the request pipeline.
+   - **next()**: Pass the request from a middleware to the next one.
  
