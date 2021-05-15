@@ -23,4 +23,12 @@
    - **app.UseRouting()**: Map the Url to a particular resource.
  
 ## Delegate:
-   
+   - Basic structure for a Delegate
+     ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate.jpg)
+   - There are three steps involved while working with delegates:
+     - Declare a delegate
+        ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-1.jpg)
+     - Set a target method
+       ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-2.jpg)
+     - Invoke a delegate
+        ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-3.jpg)
