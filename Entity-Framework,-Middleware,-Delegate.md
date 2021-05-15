@@ -24,11 +24,11 @@
  
 ## Delegate:
    - Basic structure for a Delegate
-     ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate.jpg)
+     ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate.JPG)
    - There are three steps involved while working with delegates:
      - Declare a delegate
-        ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-1.jpg)
+        ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-1.JPG)
      - Set a target method
-       ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-2.jpg)
+       ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-2.JPG)
      - Invoke a delegate
-        ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-3.jpg)
+        ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-3.JPG)
