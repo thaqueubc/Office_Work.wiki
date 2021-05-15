@@ -29,6 +29,6 @@
      - Declare a delegate
         ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-1.JPG)
      - Set a target method
-       ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-2.JPG)
+       ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-3.JPG)
      - Invoke a delegate
-        ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-3.JPG)
+        ![delegate](https://github.com/thaqueubc/Office_Work/blob/main/images/delegate-2.JPG)
