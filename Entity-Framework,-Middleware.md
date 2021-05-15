@@ -22,3 +22,5 @@
    - **next()**: Pass the request from a middleware to the next one.
    - **app.UseRouting()**: Map the Url to a particular resource.
  
+## Delegate:
+   
