@@ -7,4 +7,4 @@
 ## Sending a Request:
    - Request body:
     
-    ![pm request body](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_requestbody.jpg)
+      ![pm request body](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_requestbody.jpg)
