@@ -8,3 +8,7 @@
    - Request body:
     
       ![pm request body](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_requestbody.jpg)
+   
+   - Request Header and Authorization:
+   
+     ![pm request body](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_header.jpg)  
