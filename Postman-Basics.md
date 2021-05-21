@@ -1,5 +1,5 @@
 ## Postman Editor Basic idea:
-   - Description of different part of the editor
+   - Description of different sections of the editor
 
       ![pm editor](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_editor.jpg)
   
@@ -12,3 +12,13 @@
    - Request Header and Authorization:
    
      ![pm request body](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_header.jpg)  
+
+   - Params:
+    
+     ![pm params](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_param.jpg)  
+
+## Receiving a Response:
+   - Similar to the HTTP request, the response has a body and header.
+
+     ![pm request body](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_response.jpg)  
+ 
