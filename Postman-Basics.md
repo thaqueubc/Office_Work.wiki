@@ -1,0 +1,4 @@
+## Postman Editor Basic idea:
+   - Description of different part of the editor
+      ![pm editor](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_editor.jpg)
+  
