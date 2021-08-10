@@ -13,3 +13,9 @@
     - Uncomment : <b>Ctrl+K+C</b>
 ## Meta-Data:
    - The information that tells how the pieces of your application fit together and what other files and libraries the application requires is called metadata.
+
+## Add Route:
+   - To add a route, we need to add AppRoutingModule by using 
+     - <b> ng generate module app-routing --flat --module=app </b>
+   - Step 1: Add route to the app-routing.module.ts file.
+     ![route](https://github.com/thaqueubc/Office_Work/blob/main/images/angular1.jpg)
