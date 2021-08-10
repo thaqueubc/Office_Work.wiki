@@ -19,5 +19,5 @@
      - <b> ng generate module app-routing --flat --module=app </b>
    - Step 1: Add route to the app-routing.module.ts file.
      ![router](https://github.com/thaqueubc/Office_Work/blob/main/images/angular1.jpg)
-   - Step 2: Add <b><nav></b> and <b><router-outlet></b> in <b>app.component.html</b> file.
+   - Step 2: Add <b>nav(to add routerLink)</b> and <b>router-outlet</b> in <b>app.component.html</b> file.
      ![router](https://github.com/thaqueubc/Office_Work/blob/main/images/angular2.jpg)
