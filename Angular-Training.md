@@ -18,4 +18,6 @@
    - To add a route, we need to add AppRoutingModule by using 
      - <b> ng generate module app-routing --flat --module=app </b>
    - Step 1: Add route to the app-routing.module.ts file.
-     ![route](https://github.com/thaqueubc/Office_Work/blob/main/images/angular1.jpg)
+     ![router](https://github.com/thaqueubc/Office_Work/blob/main/images/angular1.jpg)
+   - Step 2: Add <b><nav></b> and <b><router-outlet></b> in <b>app.component.html</b> file.
+     ![router](https://github.com/thaqueubc/Office_Work/blob/main/images/angular2.jpg)
