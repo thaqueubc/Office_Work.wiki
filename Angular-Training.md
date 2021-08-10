@@ -35,7 +35,7 @@ ng add @angular/material
 
 Note: It is time-consuming to always have to add in the components you want to use if you are planning on using many components.  An option to including it as you go, is to create your own module which wraps the list of AngularMaterial modules.  This file "imports" most of the modules but it doesn't export all of them. If you find that you are missing the ability to use a particular component ensure that it is both imported and exported in this master file.  
 
-**Step 1:** Create a new file called "material.module.ts" in the root of your application.   Copy in the contents from: [Master component file](https://bitbucket.org/epass-software/angular-foundations/wiki/AngularMaterial%20-%20Master%20Component%20File)
+**Step 1:** Create a new file called "material.module.ts" in the root of your application.   Copy in the contents from: [Master component file](https://github.com/thaqueubc/Office_Work/wiki/Material-ui-master-file)
 
 **Step 2:** Import the component into app.module.ts
 
