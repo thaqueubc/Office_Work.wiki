@@ -59,3 +59,12 @@ import {AngularMaterialModule} from './material.module';
   ],
 ...
 ```
+
+## Observable: 
+   - Observable is a sequence of data that is emitted over a period of time.
+   - Observable is used frequently in Async operation, eg. Http, Routing, Event handling.
+   - In order to listen and track changes in observable, we need to use <b>Observer.</b> Observer has three methods
+     - Next()
+     - Error()
+     - Complete()
+   
