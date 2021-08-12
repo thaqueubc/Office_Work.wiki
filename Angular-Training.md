@@ -9,8 +9,8 @@
   - Stop application:
     - Press <b>Ctrl + C twice</b>
   - Comment/Uncomment a block of code in VS Code using keyboard
-    - Comment : <b>Ctrl+K+U</b>
-    - Uncomment : <b>Ctrl+K+C</b>
+    - Comment/UnComment : <b>Ctrl+/</b>
+    
 ## Meta-Data:
    - The information that tells how the pieces of your application fit together and what other files and libraries the application requires is called metadata.
 
