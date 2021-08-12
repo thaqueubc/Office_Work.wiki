@@ -10,14 +10,24 @@
 <table>
 <thead>
 <tr>
-<th>foo</th>
-<th>bar</th>
+<th>Native App</th>
+<th>Web App</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>baz</td>
-<td>bim</td>
+<td>Native Platforms are proprietary.</td>
+<td>Not as fast as the native app.</td>
+</tr>
+<tr>
+<td>Two or Three versions must be developed e.g. Andriod, iOS, Windows etc. Need to learn many languages e.g. Kotlin, Swift etc.
+</td>
+<td>User is traped inside the browser</td>
+</tr>
+<tr>
+<td>Need to pay to be a publisher on app store/Google play store. The distribution method is also complex.
+</td>
+<td>Does not work offline</td>
 </tr>
 </tbody>
 </table>
