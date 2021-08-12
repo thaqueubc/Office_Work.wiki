@@ -31,3 +31,31 @@
 </tr>
 </tbody>
 </table>
+
+## Advantages of PWAs over Native or Web app:
+<table>
+<thead>
+<tr>
+<th>From Native App</th>
+<th>From Web App</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Performance and Offline capability</td>
+<td>Linkable</td>
+</tr>
+<tr>
+<td>Installation and icon like a native app</td>
+<td>Discoverable and shareable</td>
+</tr>
+<tr>
+<td>OS Integration</td>
+<td>Easy to deploy and update</td>
+</tr>
+<tr>
+<td>Push Notifications</td>
+<td>Standards</td>
+</tr>
+</tbody>
+</table>
