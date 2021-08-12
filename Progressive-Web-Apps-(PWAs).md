@@ -42,7 +42,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Performance(should be fast like an app) and Offline capability</td>
+<td>Performance(should be fast like a native app) and Offline capability</td>
 <td>Linkable e.g. ability to share the link in social media and search engines.</td>
 </tr>
 <tr>
@@ -50,7 +50,7 @@
 <td>Discoverable and shareable</td>
 </tr>
 <tr>
-<td>OS Integration</td>
+<td>OS Integration e.g. full screen mood, apprear in task manager</td>
 <td>Easy to deployment and updating</td>
 </tr>
 <tr>
