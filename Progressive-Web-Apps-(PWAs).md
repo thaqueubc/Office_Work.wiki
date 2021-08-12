@@ -42,8 +42,8 @@
 </thead>
 <tbody>
 <tr>
-<td>Performance and Offline capability</td>
-<td>Linkable</td>
+<td>Performance(should be fast like an app) and Offline capability</td>
+<td>Linkable e.g. ability to share the link in social media and search engines.</td>
 </tr>
 <tr>
 <td>Installation and icon like a native app</td>
@@ -51,11 +51,11 @@
 </tr>
 <tr>
 <td>OS Integration</td>
-<td>Easy to deploy and update</td>
+<td>Easy to deployment and updating</td>
 </tr>
 <tr>
 <td>Push Notifications</td>
-<td>Standards</td>
+<td>Standard web technologies e.g. HTML, CSS, JS etc.</td>
 </tr>
 </tbody>
 </table>
