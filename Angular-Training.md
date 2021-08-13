@@ -67,4 +67,6 @@ import {AngularMaterialModule} from './material.module';
      - Next()
      - Error()
      - Complete()
-   
+
+## Add Service with an Observable: 
+    ![service](https://github.com/thaqueubc/Office_Work/blob/main/images/angular-services.jpg)
