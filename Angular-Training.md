@@ -69,4 +69,5 @@ import {AngularMaterialModule} from './material.module';
      - Complete()
 
 ## Add Service with an Observable: 
+   - Need to create a service, then implement Observable. Inside of the component, subscribe that service and get the change events automatically.
     ![service](https://github.com/thaqueubc/Office_Work/blob/main/images/angular-services.jpg)
