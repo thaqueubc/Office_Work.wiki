@@ -71,3 +71,7 @@ import {AngularMaterialModule} from './material.module';
 ## Add Service with an Observable: 
    - Need to create a service, then implement Observable. Inside of the component, subscribe that service and get the change events automatically.
     ![service](https://github.com/thaqueubc/Office_Work/blob/main/images/angular-services.jpg)
+
+## Angular Form using Material:
+   - Add build-in validation for forms.
+     ![form](https://github.com/thaqueubc/Office_Work/blob/main/images/Angular%20form%20error.jpg)
