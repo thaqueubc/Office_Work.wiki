@@ -23,4 +23,6 @@
      ![pm request body](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_response.jpg)  
 
 ## Sending array with params:
+   - sending an array with postman params
+       ![pm params](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_param_array.jpg)  
  
