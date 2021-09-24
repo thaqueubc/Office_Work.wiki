@@ -23,6 +23,6 @@
      ![pm request body](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_response.jpg)  
 
 ## Sending array with params:
-   - sending an array with postman params
+   - sending an array with postman params reference : https://stackoverflow.com/questions/12756688/is-it-possible-to-send-an-array-with-the-postman-chrome-extension
        ![pm params](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_param_array.jpg)  
  
