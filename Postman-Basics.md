@@ -21,4 +21,6 @@
    - Similar to the HTTP request, the response has a body and header.
 
      ![pm request body](https://github.com/thaqueubc/Office_Work/blob/main/images/PM_response.jpg)  
+
+## Sending array with params:
  
