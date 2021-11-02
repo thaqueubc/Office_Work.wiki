@@ -22,6 +22,12 @@
    - Right-click on project, then "build solution"
    - If the build is successful, the go to bin->debug. VS will create a .msi file to install the project.
 
+### ePASS Report installer:
+   - Every time we release a new version, we need to update the 'Prerelease' Branch. In VS release mood, we need to build and publish the project(ePassReporting or ePassWebAPI). This will publish the project for the updates.
+   - To create an installer/.msi file, we need to build the WixCustomActions project first. Otherwise, WixSetup project will give an error.
+   - Then we need to build the WixSetup project. If the build is successful, then we will get the path on the Output window.
+     ![create installer for epass reports](https://github.com/thaqueubc/Office_Work/blob/main/images/msi.jpg)
+
 <a name="3"></a>
 ## File Type:
    - Installer file : filename with **.wxs** extension
