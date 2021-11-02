@@ -28,6 +28,10 @@
    - Then we need to build the WixSetup project. If the build is successful, then we will get the path of the installer on the Output window.
      ![create installer for epass reports](https://github.com/thaqueubc/Office_Work/blob/main/images/msi.jpg)
 
+   - Note From Joe: I make a folder called Manual and copy all the published files there. So there's a WebUI, WebAPI, and Service folder. I zip the whole thing up as the manual zip. I then do the WiX builds and zip those up separately
+   - Note From Joe: [3:42 PM] Joe Tremblay
+If you publish a debug version, WiX Heat won't find it. It will pick up an old version.  In the WiX .proj file the location it looks for the published files is very specific.  Anytime you have really weird results, check that location against where you're publishing to. To check, unload the project and go to the very bottom to find where Heat is looking.
+
 <a name="3"></a>
 ## File Type:
    - Installer file : filename with **.wxs** extension
