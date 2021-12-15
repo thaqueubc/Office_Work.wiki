@@ -3,9 +3,10 @@
    - IIS can be installed on Windows Client machine(e.g. Windows 7, 8, 9) or Windows Server Machine (e.g. Windows 2012, 2016, 2019)
 
 ## Application Pool:
-   - Application pools allow isolating the web applications from one another, even if they are running on the same server. This way, if there is an error in one app, it won't take down other applications.
-   - Applications pools allow separating different apps that require different levels of security.
-   - Assume a scenario where swimmers swim in the swimming pool in the areas reserved for them.what happens if swimmers swim other than the areas reserved for them, the whole thing would become a mess. Similarly, IIS uses application pools to separate one process from another.
+   - Application pool allows isolating the web applications from one another, even if they are running on the same server. This way, if there is an error in one app, it won't take down other applications.
+   - Application pool allows separating different apps that require different levels of security.
+   - Application pool allows stopping an app without stopping the whole IIS Server.
+   - Assume a scenario where swimmers swim in the swimming pool in the areas reserved for them. What happens if swimmers swim other than the areas reserved for them, the whole thing would become a mess. Similarly, IIS uses application pools to separate one process from another.
    - Resource: https://www.developer.com/net/asp/article.php/2245511/IIS-and-ASPNET-The-Application-Pool.htm
 
 ## Create an application pool:
@@ -19,7 +20,7 @@
      ![IIS config](https://github.com/thaqueubc/Office_Work/blob/main/images/wix19.jpg)  
 
 ## Quote inside of a String:
-   - To write double quote inside of a double quoted string either use **&quote;** or use the following approach.
+   - To write a double quote inside of a double-quoted string either use **&quote;** or use the following approach.
         ![quote issue](https://github.com/thaqueubc/Office_Work/blob/main/images/9.jpg)  
 ## How IIS works:
    - When we build/compile a .net project, it creates a **dll** in **Project root -> bin -> debug ** folder. If we want to use this project in any other project as a reference, then we need to add the dll.
