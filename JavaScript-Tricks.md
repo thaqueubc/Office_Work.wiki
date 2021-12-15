@@ -1,5 +1,5 @@
 ## Get the last date of a month(dynamically):
-   - Setting day parameter to 0 means one day less than first day of the month which is last day of the previous month.
+   - Setting the day parameter to 0 means one day less than the first day of the month which is the last day of the previous month.
      ![date](https://github.com/thaqueubc/Office_Work/blob/main/images/7.jpg)
   
 ## Ajax call to invoke the Controller:
@@ -7,13 +7,14 @@
       ![ajax](https://github.com/thaqueubc/Office_Work/blob/main/images/ajax.jpg)
 
 ## Add or Remove Options from a Dropdown using jquery:
-   - A Good Resource : https://paulund.co.uk/add-and-remove-options-in-select-using-jquery
+   - A Good Resource: https://paulund.co.uk/add-and-remove-options-in-select-using-jquery
+
+## JavaScript and LINQ:
 
 Although JavaScript does not formally implement a LINQ component to the language at this time, they do implement some similar methods.   For those C# developers that enjoy using the LINQ component of C#, the following are examples of equivalent methods between the two.
 
-These samples were copied and slightly modified from Dan B.. The direct link to his page is: 
+These samples were copied and slightly modified from Dan B. The direct link to his page is: 
 [DanB-JSLINQ](https://gist.github.com/DanDiplo/30528387da41332ff22b)
-
 
 ```
 #!JavaScript
