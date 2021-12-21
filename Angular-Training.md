@@ -78,3 +78,6 @@ import {AngularMaterialModule} from './material.module';
 
 ## Type Casting to Titlecase:
    ![type-casting](https://github.com/thaqueubc/Office_Work/blob/main/images/angular-typeCasting.jpg)
+
+## How to deploy angular project in IIS:
+   ![deployment](https://github.com/thaqueubc/Office_Work/blob/main/images/angularBuild.jpg)
