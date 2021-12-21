@@ -75,3 +75,6 @@ import {AngularMaterialModule} from './material.module';
 ## Angular Form using Material:
    - Add build-in validation for forms.
      ![form](https://github.com/thaqueubc/Office_Work/blob/main/images/Angular%20form%20error.jpg)
+
+## Type Casting to Titlecase:
+   ![type-casting](https://github.com/thaqueubc/Office_Work/blob/main/images/angular-typeCasting.jpg)
