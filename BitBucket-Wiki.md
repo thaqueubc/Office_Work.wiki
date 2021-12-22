@@ -3,5 +3,6 @@
      ![step1](https://github.com/thaqueubc/Office_Work/blob/main/images/wiki1.jpg)
    - Step 02:
      ![step2](https://github.com/thaqueubc/Office_Work/blob/main/images/wiki2.jpg)
-   - Step 03:
-     ![step3](https://github.com/thaqueubc/Office_Work/blob/main/images/wiki3.jpg)
+   - Step 03: Here is the result,
+
+      ![step3](https://github.com/thaqueubc/Office_Work/blob/main/images/wiki3.jpg)
