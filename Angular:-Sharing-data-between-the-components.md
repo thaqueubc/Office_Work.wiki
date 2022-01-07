@@ -17,4 +17,4 @@
    - We can combine Input and Output together with **[()]**, that means we can ***[(send Input and get output with the same variable)]***
 
 ### Template Reference
-    - Syntax : **#templateName**
+   - Syntax : **#templateName**
