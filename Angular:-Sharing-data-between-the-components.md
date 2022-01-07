@@ -11,6 +11,6 @@
    - Input values are initialized in **ngOnInIt()**, not in the **constructor()**. This is important to remember.
 
 ### @Output() decorator
-   - A good example of sharing data using @Input() is explained below,
+   - A good example of sharing data using @Output() is explained below,
        ![input](https://github.com/thaqueubc/Office_Work/blob/main/images/angular_output.jpg)
    - Input is represented with **Parenthesis ()**. That means, in html, we use ***(value emitted from the child component)***.
