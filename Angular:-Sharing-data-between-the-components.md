@@ -15,3 +15,6 @@
        ![input](https://github.com/thaqueubc/Office_Work/blob/main/images/angular_output.jpg)
    - Output is represented with **Parenthesis ()**. That means, in html, we use ***(value emitted from the child component)***.
    - We can combine Input and Output together with **[()]**, that means we can ***[(send Input and get output with the same variable)]***
+
+### Template Reference
+    - Syntax : **#templateName**
